@@ -2,7 +2,7 @@
 #  Vagrantfile — orquestra o laboratório completo do curso de Cybersecurity
 # =============================================================================
 #
-#  Por que Vagrant: alunos com Windows, macOS e Linux conseguem subir
+#  -Por que Vagrant: alunos com Windows, macOS e Linux conseguem subir
 #  exatamente o mesmo ambiente com:
 #       vagrant up
 #  e descartar quando estragarem com:
